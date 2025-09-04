@@ -1,0 +1,836 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="201.444" tests="28" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\2421305\eclipse-workspace\Emi\target\test-classes;C:\Users\2421305\eclipse-workspace\Emi\target\classes;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-api\4.35.0\selenium-api-4.35.0.jar;C:\Users\2421305\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-json\4.35.0\selenium-json-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.35.0\selenium-manager-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-http\4.35.0\selenium-http-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.35.0\selenium-remote-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\2421305\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\2421305\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\2421305\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-api\1.53.0\opentelemetry-api-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-context\1.53.0\opentelemetry-context-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-common\1.53.0\opentelemetry-common-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.53.0\opentelemetry-exporter-logging-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.53.0\opentelemetry-sdk-common-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.53.0\opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.53.0\opentelemetry-sdk-extension-autoconfigure-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.53.0\opentelemetry-sdk-trace-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.53.0\opentelemetry-sdk-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.53.0\opentelemetry-sdk-metrics-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.53.0\opentelemetry-sdk-logs-1.53.0.jar;C:\Users\2421305\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-os\4.35.0\selenium-os-4.35.0.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-support\4.35.0\selenium-support-4.35.0.jar;C:\Users\2421305\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\2421305\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\2421305\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\2421305\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\2421305\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\2421305\.m2\repository\org\apache\poi\poi\5.4.1\poi-5.4.1.jar;C:\Users\2421305\.m2\repository\commons-codec\commons-codec\1.18.0\commons-codec-1.18.0.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\2421305\.m2\repository\commons-io\commons-io\2.18.0\commons-io-2.18.0.jar;C:\Users\2421305\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\2421305\.m2\repository\org\apache\poi\poi-ooxml\5.4.1\poi-ooxml-5.4.1.jar;C:\Users\2421305\.m2\repository\org\apache\poi\poi-ooxml-lite\5.4.1\poi-ooxml-lite-5.4.1.jar;C:\Users\2421305\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\Users\2421305\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\2421305\.m2\repository\io\github\bonigarcia\webdrivermanager\6.2.0\webdrivermanager-6.2.0.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java\3.5.3\docker-java-3.5.3.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-core\3.5.3\docker-java-core-3.5.3.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-api\3.5.3\docker-java-api-3.5.3.jar;C:\Users\2421305\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.4\jackson-annotations-2.18.4.jar;C:\Users\2421305\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.4\jackson-databind-2.18.4.jar;C:\Users\2421305\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.4\jackson-core-2.18.4.jar;C:\Users\2421305\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.5.3\docker-java-transport-httpclient5-3.5.3.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-transport\3.5.3\docker-java-transport-3.5.3.jar;C:\Users\2421305\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\2421305\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\2421305\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\2421305\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\2421305\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\2421305\.m2\repository\net\java\dev\jna\jna-platform\5.17.0\jna-platform-5.17.0.jar;C:\Users\2421305\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\2421305\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.23.1\log4j-slf4j2-impl-2.23.1.jar;C:\Users\2421305\.m2\repository\xerces\xercesImpl\2.12.2\xercesImpl-2.12.2.jar;C:\Users\2421305\.m2\repository\xml-apis\xml-apis\1.4.01\xml-apis-1.4.01.jar;C:\Users\2421305\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\2421305\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-java\7.23.0\cucumber-java-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-core\7.23.0\cucumber-core-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-gherkin\7.23.0\cucumber-gherkin-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.23.0\cucumber-gherkin-messages-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\gherkin\32.1.1\gherkin-32.1.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\messages\27.2.0\messages-27.2.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\testng-xml-formatter\0.3.1\testng-xml-formatter-0.3.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\datatable\7.23.0\datatable-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-plugin\7.23.0\cucumber-plugin-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\docstring\7.23.0\docstring-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\html-formatter\21.10.1\html-formatter-21.10.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\junit-xml-formatter\0.7.1\junit-xml-formatter-0.7.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\2421305\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-testng\7.23.0\cucumber-testng-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-junit\7.23.0\cucumber-junit-7.23.0.jar;C:\Users\2421305\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\2421305\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.29.0\allure-cucumber7-jvm-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-java-commons\2.29.0\allure-java-commons-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-model\2.29.0\allure-model-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-testng\2.29.0\allure-testng-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-test-filter\2.29.0\allure-test-filter-2.29.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="user.country.format" value="001"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\2421305\AppData\Local\Temp\surefire8508292331569579431\surefirebooter-20250904100339621_3.jar C:\Users\2421305\AppData\Local\Temp\surefire8508292331569579431 2025-09-04T10-03-39_497-jvmRun1 surefire-20250904100339621_1tmp surefire_0-20250904100339621_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\2421305\eclipse-workspace\Emi\target\test-classes;C:\Users\2421305\eclipse-workspace\Emi\target\classes;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-java\4.35.0\selenium-java-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-api\4.35.0\selenium-api-4.35.0.jar;C:\Users\2421305\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.35.0\selenium-chrome-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.35.0\selenium-chromium-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-json\4.35.0\selenium-json-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.35.0\selenium-manager-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.35.0\selenium-devtools-v137-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.35.0\selenium-devtools-v138-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v139\4.35.0\selenium-devtools-v139-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.35.0\selenium-edge-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.35.0\selenium-firefox-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-http\4.35.0\selenium-http-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.35.0\selenium-ie-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.35.0\selenium-remote-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\2421305\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\2421305\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\2421305\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-api\1.53.0\opentelemetry-api-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-context\1.53.0\opentelemetry-context-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-common\1.53.0\opentelemetry-common-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.53.0\opentelemetry-exporter-logging-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.53.0\opentelemetry-sdk-common-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.53.0\opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.53.0\opentelemetry-sdk-extension-autoconfigure-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.53.0\opentelemetry-sdk-trace-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.53.0\opentelemetry-sdk-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.53.0\opentelemetry-sdk-metrics-1.53.0.jar;C:\Users\2421305\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.53.0\opentelemetry-sdk-logs-1.53.0.jar;C:\Users\2421305\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-os\4.35.0\selenium-os-4.35.0.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.35.0\selenium-safari-driver-4.35.0.jar;C:\Users\2421305\.m2\repository\org\seleniumhq\selenium\selenium-support\4.35.0\selenium-support-4.35.0.jar;C:\Users\2421305\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\2421305\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\2421305\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\2421305\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\2421305\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\2421305\.m2\repository\org\apache\poi\poi\5.4.1\poi-5.4.1.jar;C:\Users\2421305\.m2\repository\commons-codec\commons-codec\1.18.0\commons-codec-1.18.0.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\2421305\.m2\repository\commons-io\commons-io\2.18.0\commons-io-2.18.0.jar;C:\Users\2421305\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\2421305\.m2\repository\org\apache\poi\poi-ooxml\5.4.1\poi-ooxml-5.4.1.jar;C:\Users\2421305\.m2\repository\org\apache\poi\poi-ooxml-lite\5.4.1\poi-ooxml-lite-5.4.1.jar;C:\Users\2421305\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\Users\2421305\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\2421305\.m2\repository\io\github\bonigarcia\webdrivermanager\6.2.0\webdrivermanager-6.2.0.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java\3.5.3\docker-java-3.5.3.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-core\3.5.3\docker-java-core-3.5.3.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-api\3.5.3\docker-java-api-3.5.3.jar;C:\Users\2421305\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.4\jackson-annotations-2.18.4.jar;C:\Users\2421305\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.4\jackson-databind-2.18.4.jar;C:\Users\2421305\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.4\jackson-core-2.18.4.jar;C:\Users\2421305\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.5.3\docker-java-transport-httpclient5-3.5.3.jar;C:\Users\2421305\.m2\repository\com\github\docker-java\docker-java-transport\3.5.3\docker-java-transport-3.5.3.jar;C:\Users\2421305\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\2421305\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\2421305\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\2421305\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\2421305\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\2421305\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\2421305\.m2\repository\net\java\dev\jna\jna-platform\5.17.0\jna-platform-5.17.0.jar;C:\Users\2421305\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\2421305\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.23.1\log4j-slf4j2-impl-2.23.1.jar;C:\Users\2421305\.m2\repository\xerces\xercesImpl\2.12.2\xercesImpl-2.12.2.jar;C:\Users\2421305\.m2\repository\xml-apis\xml-apis\1.4.01\xml-apis-1.4.01.jar;C:\Users\2421305\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\2421305\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-java\7.23.0\cucumber-java-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-core\7.23.0\cucumber-core-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-gherkin\7.23.0\cucumber-gherkin-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.23.0\cucumber-gherkin-messages-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\gherkin\32.1.1\gherkin-32.1.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\messages\27.2.0\messages-27.2.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\testng-xml-formatter\0.3.1\testng-xml-formatter-0.3.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\datatable\7.23.0\datatable-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-plugin\7.23.0\cucumber-plugin-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\docstring\7.23.0\docstring-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\html-formatter\21.10.1\html-formatter-21.10.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\junit-xml-formatter\0.7.1\junit-xml-formatter-0.7.1.jar;C:\Users\2421305\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\2421305\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-testng\7.23.0\cucumber-testng-7.23.0.jar;C:\Users\2421305\.m2\repository\io\cucumber\cucumber-junit\7.23.0\cucumber-junit-7.23.0.jar;C:\Users\2421305\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\2421305\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.29.0\allure-cucumber7-jvm-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-java-commons\2.29.0\allure-java-commons-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-model\2.29.0\allure-model-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-testng\2.29.0\allure-testng-2.29.0.jar;C:\Users\2421305\.m2\repository\io\qameta\allure\allure-test-filter\2.29.0\allure-test-filter-2.29.0.jar;"/>
+    <property name="allure.results.directory" value="target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\2421305"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-09-19"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\2421305\eclipse-workspace\Emi"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\2421305\AppData\Local\Temp\surefire8508292331569579431\surefirebooter-20250904100339621_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21+35-LTS-2513"/>
+    <property name="user.name" value="2421305"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="cucumber.publish.enabled" value="false"/>
+    <property name="localRepository" value="C:\Users\2421305\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\2421305\AppData\Local\Temp\"/>
+    <property name="java.version" value="21"/>
+    <property name="user.dir" value="C:\Users\2421305\eclipse-workspace\Emi"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Eclipse IDE 2025-03 R/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin/server;C:/Eclipse IDE 2025-03 R/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\cursor\resources\app\bin;C:\Maven 3.9.9\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\2421305\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.5\bin;C:\Users\2421305\Downloads\allure-2.29.0\bin;;C:\Users\2421305\AppData\Local\Programs\Git\cmd;C:\Users\2421305\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin;;C:\Eclipse IDE 2025-03 R\eclipse;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21+35-LTS-2513"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Calculate Car EMI for 1 year loan and verify first month breakdown&quot;, &quot;Car EMI calculation&quot;](1)" classname="com.emi.runners.CucumberTestRunner" time="13.947">
+    <system-out><![CDATA[
+@tc_fn_01 @car @smoke @regression
+Scenario: Calculate Car EMI for 1 year loan and verify first month breakdown &amp#27;[90m# src/test/resources/features/car_emi.feature:4&amp#27;[0m
+
+@tc_fn_01 @car @smoke @regression
+Scenario: Calculate Car EMI for 1 year loan and verify first month breakdown &amp#27;[90m# src/test/resources/features/car_emi.feature:4&amp#27;[0m
+10:03:42.399 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:03:42.399 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:03:45.823 [TestNG-tests-2] INFO  com.emi.utils.ConfigReader - Configuration properties loaded successfully
+10:03:45.850 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:03:45.850 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:03:47.377 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:03:47.377 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:03:48.388 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI launch the Car EMI Calculator application&amp#27;[0m                          &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_launch_car_emi_app()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 162773 bytes]
+
+10:03:49.715 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI launch the Car EMI Calculator application&amp#27;[0m                          &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_launch_car_emi_app()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 165107 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI calculate Car EMI by reading date from file&amp#27;[0m                         &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_calculate_car_emi()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 160901 bytes]
+
+10:03:52.967 [TestNG-tests-2] INFO  com.emi.pages.CarEmiCalculatorPage - 17,496 is the loan emi of car
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see the EMI amount displayed&amp#27;[0m                                 &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_get_emi_result()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 114812 bytes]
+
+10:03:53.423 [TestNG-tests-2] INFO  com.emi.pages.CarEmiCalculatorPage - Principle: ₹ 5,621 Interest: ₹ 11,875
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the first month principal and interest breakdown&amp#27;[0m          &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_should_see_the_first_month_principal_and_interest_breakdown()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 141519 bytes]
+
+10:03:53.593 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI calculate Car EMI by reading date from file&amp#27;[0m                         &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_calculate_car_emi()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 164061 bytes]
+
+10:03:54.193 [TestNG-tests-1] INFO  com.emi.pages.CarEmiCalculatorPage - 17,496 is the loan emi of car
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see the EMI amount displayed&amp#27;[0m                                 &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_get_emi_result()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 113233 bytes]
+
+10:03:54.622 [TestNG-tests-1] INFO  com.emi.pages.CarEmiCalculatorPage - Principle: ₹ 5,621 Interest: ₹ 11,875
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI should see the first month principal and interest breakdown&amp#27;[0m          &amp#27;[90m# com.emi.stepdefinitions.CarEmiSteps.i_should_see_the_first_month_principal_and_interest_breakdown()&amp#27;[0m
+
+    Embedding Calculate Car EMI for 1 year loan and verify first month breakdown [image/png 142043 bytes]
+
+10:03:54.855 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:03:56.206 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Calculate Car EMI for 1 year loan and verify first month breakdown&quot;, &quot;Car EMI calculation&quot;](1)" classname="com.emi.runners.CucumberTestRunner" time="1.702">
+    <system-out><![CDATA[
+@loan @emi @functional @emi_calculator @smoke @regression @tc_fn_03
+Scenario: TC-FN-03 Navigate to EMI Calculator tab and verify UI elements                &amp#27;[90m# src/test/resources/features/emi_calculator.feature:10&amp#27;[0m
+10:03:56.236 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:03:57.922 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-03 Navigate to EMI Calculator tab and verify UI elements&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](2)" classname="com.emi.runners.CucumberTestRunner" time="16.436">
+    <system-out><![CDATA[
+@loan @emi @functional @emi_calculator @smoke @regression @tc_fn_03
+Scenario: TC-FN-03 Navigate to EMI Calculator tab and verify UI elements                &amp#27;[90m# src/test/resources/features/emi_calculator.feature:10&amp#27;[0m
+10:03:57.939 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:03:59.715 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:03:59.715 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:01.679 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:04:01.788 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:01.789 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 212716 bytes]
+
+10:04:04.316 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI navigate to the EMI Calculator tab&amp#27;[0m                                             &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_navigate_to_the_emi_calculator_tab()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 212716 bytes]
+
+1500000 10.23  6 10500
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 210418 bytes]
+
+10:04:06.812 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI navigate to the EMI Calculator tab&amp#27;[0m                                             &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_navigate_to_the_emi_calculator_tab()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 210418 bytes]
+
+1500000 10.23  6 10500
+10:04:08.321 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:04:09.267 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:04:09.849 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:04:10.884 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:04:11.381 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI enter loan details in emi calculator&amp#27;[0m                                            &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_loan_details()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 142599 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall UI elements such as text boxes and controls should be visible and functional&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_ui_elements_visible_and_functional()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 142599 bytes]
+
+10:04:11.815 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:12.416 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:04:13.938 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI enter loan details in emi calculator&amp#27;[0m                                            &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_loan_details()&amp#27;[0m
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 142299 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall UI elements such as text boxes and controls should be visible and functional&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_ui_elements_visible_and_functional()&amp#27;[0m
+10:04:14.347 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-03 Navigate to EMI Calculator tab and verify UI elements&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](2)" classname="com.emi.runners.CucumberTestRunner" time="3.89">
+    <system-out><![CDATA[
+@loan @emi @functional @emi_calculator @smoke @regression @tc_fn_04
+Scenario: TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment &amp#27;[90m# src/test/resources/features/emi_calculator.feature:16&amp#27;[0m
+10:04:14.376 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+
+    Embedding TC-FN-03 Navigate to EMI Calculator tab and verify UI elements [image/png 142299 bytes]
+
+10:04:14.426 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:17.154 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:17.154 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:18.249 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](3)" classname="com.emi.runners.CucumberTestRunner" time="7.497">
+    <system-out><![CDATA[
+@loan @emi @functional @emi_calculator @smoke @regression @tc_fn_04
+Scenario: TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment &amp#27;[90m# src/test/resources/features/emi_calculator.feature:16&amp#27;[0m
+10:04:18.260 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:04:19.209 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment [image/png 212716 bytes]
+
+10:04:22.062 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:22.063 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:22.399 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Tenure type validation passed. Year value: 5, Month value: 60
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI toggle the loan tenure type between years and months&amp#27;[0m                          &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_toggle_the_loan_tenure_type_between_years_and_months()&amp#27;[0m
+
+    Embedding TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment [image/png 132592 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe tenure type should be updated accordingly&amp#27;[0m                                   &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.the_tenure_type_should_be_updated_accordingly()&amp#27;[0m
+
+    Embedding TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment [image/png 132479 bytes]
+
+10:04:22.768 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:23.928 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment [image/png 210418 bytes]
+
+10:04:25.742 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](3)" classname="com.emi.runners.CucumberTestRunner" time="6.084">
+    <system-out><![CDATA[
+@loan @emi @functional @loan_amount @regression @tc_fn_05
+Scenario: TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements        &amp#27;[90m# src/test/resources/features/emi_calculator.feature:21&amp#27;[0m
+10:04:25.764 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:04:27.123 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Tenure type validation passed. Year value: 5, Month value: 60
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI toggle the loan tenure type between years and months&amp#27;[0m                          &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_toggle_the_loan_tenure_type_between_years_and_months()&amp#27;[0m
+
+    Embedding TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment [image/png 138870 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe tenure type should be updated accordingly&amp#27;[0m                                   &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.the_tenure_type_should_be_updated_accordingly()&amp#27;[0m
+
+    Embedding TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment [image/png 138725 bytes]
+
+10:04:27.500 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:28.639 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:28.640 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:30.551 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:04:31.831 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](4)" classname="com.emi.runners.CucumberTestRunner" time="10.153">
+    <system-out><![CDATA[
+@loan @emi @functional @loan_amount @regression @tc_fn_05
+Scenario: TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements        &amp#27;[90m# src/test/resources/features/emi_calculator.feature:21&amp#27;[0m
+10:04:31.850 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 212716 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI navigate to the Loan Amount Calculator tab&amp#27;[0m                                     &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_navigate_to_the_loan_amount_calculator_tab()&amp#27;[0m
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 210728 bytes]
+
+10:04:34.054 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - EMI field set/read. Skipping equality validation due to dynamic behavior
+10:04:35.025 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:35.026 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:35.720 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:04:37.116 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:04:37.203 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+10:04:38.801 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI enter EMI details in loan amount&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_emi_details()&amp#27;[0m
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 210418 bytes]
+
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 139882 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI navigate to the Loan Amount Calculator tab&amp#27;[0m                                     &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_navigate_to_the_loan_amount_calculator_tab()&amp#27;[0m
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall UI elements such as text boxes and controls should be visible and functional&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_ui_elements_visible_and_functional()&amp#27;[0m
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 208396 bytes]
+
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 139882 bytes]
+
+10:04:39.330 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:40.753 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - EMI field set/read. Skipping equality validation due to dynamic behavior
+10:04:41.986 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](4)" classname="com.emi.runners.CucumberTestRunner" time="7.386">
+    <system-out><![CDATA[
+@loan @emi @functional @loan_amount @regression @tc_fn_06
+Scenario: TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment &amp#27;[90m# src/test/resources/features/emi_calculator.feature:27&amp#27;[0m
+10:04:42.002 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:04:42.308 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:04:43.793 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:04:44.745 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:44.745 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:45.338 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI enter EMI details in loan amount&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_emi_details()&amp#27;[0m
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 139282 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall UI elements such as text boxes and controls should be visible and functional&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_ui_elements_visible_and_functional()&amp#27;[0m
+
+    Embedding TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements [image/png 139282 bytes]
+
+10:04:45.926 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:46.852 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment [image/png 212716 bytes]
+
+10:04:49.371 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](5)" classname="com.emi.runners.CucumberTestRunner" time="4.418">
+    <system-out><![CDATA[
+@loan @emi @functional @loan_amount @regression @tc_fn_06
+Scenario: TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment &amp#27;[90m# src/test/resources/features/emi_calculator.feature:27&amp#27;[0m
+10:04:49.383 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:04:49.796 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Tenure type validation passed. Year value: 5, Month value: 60
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI toggle the loan tenure type between years and months&amp#27;[0m                          &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_toggle_the_loan_tenure_type_between_years_and_months()&amp#27;[0m
+
+    Embedding TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment [image/png 132665 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe tenure type should be updated accordingly&amp#27;[0m                                   &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.the_tenure_type_should_be_updated_accordingly()&amp#27;[0m
+
+    Embedding TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment [image/png 132479 bytes]
+
+10:04:50.194 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:52.398 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:52.398 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:53.792 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](5)" classname="com.emi.runners.CucumberTestRunner" time="7.741">
+    <system-out><![CDATA[
+@loan @emi @functional @loan_tenure @regression @tc_fn_07
+Scenario: TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements        &amp#27;[90m# src/test/resources/features/emi_calculator.feature:32&amp#27;[0m
+10:04:53.804 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:04:54.539 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment [image/png 210418 bytes]
+
+10:04:57.377 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:04:57.378 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:04:57.869 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Tenure type validation passed. Year value: 5, Month value: 60
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI toggle the loan tenure type between years and months&amp#27;[0m                          &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_toggle_the_loan_tenure_type_between_years_and_months()&amp#27;[0m
+
+    Embedding TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment [image/png 138815 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe tenure type should be updated accordingly&amp#27;[0m                                   &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.the_tenure_type_should_be_updated_accordingly()&amp#27;[0m
+
+    Embedding TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment [image/png 138725 bytes]
+
+10:04:58.325 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:04:59.346 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 212716 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI navigate to the Loan Tenure Calculator tab&amp#27;[0m                                     &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_navigate_to_the_loan_tenure_calculator_tab()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 211644 bytes]
+
+10:05:01.522 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](6)" classname="com.emi.runners.CucumberTestRunner" time="9.389">
+    <system-out><![CDATA[
+@loan @emi @functional @loan_tenure @regression @tc_fn_07
+Scenario: TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements        &amp#27;[90m# src/test/resources/features/emi_calculator.feature:32&amp#27;[0m
+10:05:01.552 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:05:02.786 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:05:04.485 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - EMI field set/read. Skipping equality validation due to dynamic behavior
+10:05:04.565 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:04.565 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:05:06.093 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:05:06.433 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:05:07.626 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI enter EMI details in loan tenure&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_loan_tenure_calculator_details()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 140903 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall UI elements such as text boxes and controls should be visible and functional&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_ui_elements_visible_and_functional()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 140903 bytes]
+
+10:05:08.091 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 210418 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI navigate to the Loan Tenure Calculator tab&amp#27;[0m                                     &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_navigate_to_the_loan_tenure_calculator_tab()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 209308 bytes]
+
+10:05:10.180 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:05:10.919 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](6)" classname="com.emi.runners.CucumberTestRunner" time="7.558">
+    <system-out><![CDATA[
+@loan @emi @regression @tc_fl_01 @positive
+Scenario: TC-FL-01 Validate EMI text boxes with valid inputs &amp#27;[90m# src/test/resources/features/emi_calculator.feature:40&amp#27;[0m
+10:05:10.945 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:05:11.704 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - EMI field set/read. Skipping equality validation due to dynamic behavior
+10:05:13.328 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:05:13.634 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:13.634 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:05:15.015 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI enter EMI details in loan tenure&amp#27;[0m                                                &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_loan_tenure_calculator_details()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 140854 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall UI elements such as text boxes and controls should be visible and functional&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_ui_elements_visible_and_functional()&amp#27;[0m
+
+    Embedding TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements [image/png 140854 bytes]
+
+10:05:15.556 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:05:15.780 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                      &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-01 Validate EMI text boxes with valid inputs [image/png 212716 bytes]
+
+1900000 9.23  8 8500
+10:05:18.479 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-01 Validate EMI text boxes with valid inputs&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](7)" classname="com.emi.runners.CucumberTestRunner" time="8.314">
+    <system-out><![CDATA[
+@loan @emi @regression @tc_fl_01 @positive
+Scenario: TC-FL-01 Validate EMI text boxes with valid inputs &amp#27;[90m# src/test/resources/features/emi_calculator.feature:40&amp#27;[0m
+10:05:18.501 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:05:19.068 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:05:20.546 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:05:21.228 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:21.229 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:05:22.106 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:05:23.453 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:05:23.637 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter valid text box values in emi calculator&amp#27;[0m       &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_valid_text_values()&amp#27;[0m
+
+    Embedding TC-FL-01 Validate EMI text boxes with valid inputs [image/png 142544 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall EMI input fields should be valid and functional&amp#27;[0m   &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_emi_input_fields_valid()&amp#27;[0m
+
+    Embedding TC-FL-01 Validate EMI text boxes with valid inputs [image/png 142544 bytes]
+
+10:05:24.054 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                      &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-01 Validate EMI text boxes with valid inputs [image/png 210418 bytes]
+
+1900000 9.23  8 8500
+10:05:26.737 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:05:26.788 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-01 Validate EMI text boxes with valid inputs&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](7)" classname="com.emi.runners.CucumberTestRunner" time="7.869">
+    <system-out><![CDATA[
+@loan @emi @field @negative @regression @tc_fl_02
+Scenario: TC-FL-02 Validate that all input fields reset on non-numeric input  &amp#27;[90m# src/test/resources/features/emi_calculator.feature:45&amp#27;[0m
+10:05:26.813 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:05:28.287 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:05:29.461 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:29.461 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:05:29.940 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:05:31.297 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:05:31.493 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter valid text box values in emi calculator&amp#27;[0m       &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_valid_text_values()&amp#27;[0m
+
+    Embedding TC-FL-01 Validate EMI text boxes with valid inputs [image/png 142338 bytes]
+
+true true true true
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall EMI input fields should be valid and functional&amp#27;[0m   &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.all_emi_input_fields_valid()&amp#27;[0m
+
+    Embedding TC-FL-01 Validate EMI text boxes with valid inputs [image/png 142338 bytes]
+
+10:05:32.008 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                       &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-02 Validate that all input fields reset on non-numeric input [image/png 212716 bytes]
+
+10:05:34.665 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-02 Validate that all input fields reset on non-numeric input&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](8)" classname="com.emi.runners.CucumberTestRunner" time="4.123">
+    <system-out><![CDATA[
+@loan @emi @field @negative @regression @tc_fl_02
+Scenario: TC-FL-02 Validate that all input fields reset on non-numeric input  &amp#27;[90m# src/test/resources/features/emi_calculator.feature:45&amp#27;[0m
+10:05:34.686 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter non-numeric values in emi calculator&amp#27;[0m                           &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_non_numeric_values()&amp#27;[0m
+
+    Embedding TC-FL-02 Validate that all input fields reset on non-numeric input [image/png 141119 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall fields should reject non-numeric input and reset to default values&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.fields_should_reject_non_numeric()&amp#27;[0m
+
+    Embedding TC-FL-02 Validate that all input fields reset on non-numeric input [image/png 141119 bytes]
+
+10:05:35.215 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:05:37.760 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:37.760 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:05:38.789 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-02 Validate that all input fields reset on non-numeric input&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](8)" classname="com.emi.runners.CucumberTestRunner" time="8.751">
+    <system-out><![CDATA[
+@loan @emi @field @negative @regression @tc_fl_03
+Scenario: TC-FL-03 Validate that all input fields reset on negative input   &amp#27;[90m# src/test/resources/features/emi_calculator.feature:50&amp#27;[0m
+10:05:38.803 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:05:39.507 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                       &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-02 Validate that all input fields reset on non-numeric input [image/png 210418 bytes]
+
+10:05:41.503 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:41.504 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter non-numeric values in emi calculator&amp#27;[0m                           &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_non_numeric_values()&amp#27;[0m
+10:05:43.886 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+
+    Embedding TC-FL-02 Validate that all input fields reset on non-numeric input [image/png 140867 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall fields should reject non-numeric input and reset to default values&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.fields_should_reject_non_numeric()&amp#27;[0m
+
+    Embedding TC-FL-02 Validate that all input fields reset on non-numeric input [image/png 140867 bytes]
+
+10:05:44.316 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                     &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-03 Validate that all input fields reset on negative input [image/png 212716 bytes]
+
+10:05:47.545 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-03 Validate that all input fields reset on negative input&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](9)" classname="com.emi.runners.CucumberTestRunner" time="3.634">
+    <system-out><![CDATA[
+@loan @emi @field @negative @regression @tc_fl_03
+Scenario: TC-FL-03 Validate that all input fields reset on negative input   &amp#27;[90m# src/test/resources/features/emi_calculator.feature:50&amp#27;[0m
+10:05:47.556 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+17,00,000 6 11,674 1700000 10.34 6 11674
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter negative values in emi calculator&amp#27;[0m                            &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_negative_values()&amp#27;[0m
+
+    Embedding TC-FL-03 Validate that all input fields reset on negative input [image/png 142263 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall fields should reset to the equivalent positive values or default&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.fields_should_reset_to_positive_or_default()&amp#27;[0m
+
+    Embedding TC-FL-03 Validate that all input fields reset on negative input [image/png 142263 bytes]
+
+10:05:48.144 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:05:50.429 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:50.429 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:05:51.179 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-03 Validate that all input fields reset on negative input&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](9)" classname="com.emi.runners.CucumberTestRunner" time="8.522">
+    <system-out><![CDATA[
+@loan @emi @field @negative @regression @tc_fl_04
+Scenario: TC-FL-04 Validate that all input fields reset when left blank &amp#27;[90m# src/test/resources/features/emi_calculator.feature:55&amp#27;[0m
+10:05:51.189 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:05:52.454 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:05:54.120 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:05:54.121 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                     &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-03 Validate that all input fields reset on negative input [image/png 210418 bytes]
+
+10:05:56.156 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+17,00,000 6 11,674 1700000 10.34 6 11674
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter negative values in emi calculator&amp#27;[0m                            &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_negative_values()&amp#27;[0m
+
+    Embedding TC-FL-03 Validate that all input fields reset on negative input [image/png 141966 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall fields should reset to the equivalent positive values or default&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.fields_should_reset_to_positive_or_default()&amp#27;[0m
+
+    Embedding TC-FL-03 Validate that all input fields reset on negative input [image/png 141966 bytes]
+
+10:05:56.888 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-04 Validate that all input fields reset when left blank [image/png 212716 bytes]
+
+10:05:59.697 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-04 Validate that all input fields reset when left blank&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](10)" classname="com.emi.runners.CucumberTestRunner" time="3.925">
+    <system-out><![CDATA[
+@loan @emi @field @negative @regression @tc_fl_04
+Scenario: TC-FL-04 Validate that all input fields reset when left blank &amp#27;[90m# src/test/resources/features/emi_calculator.feature:55&amp#27;[0m
+10:05:59.714 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI leave all input fields empty in emi calculator&amp#27;[0m                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_leave_all_input_fields_empty()&amp#27;[0m
+
+    Embedding TC-FL-04 Validate that all input fields reset when left blank [image/png 141119 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall fields should reset to default values (zero or placeholders)&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.fields_should_reset_to_default_values()&amp#27;[0m
+
+    Embedding TC-FL-04 Validate that all input fields reset when left blank [image/png 141119 bytes]
+
+10:06:00.416 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:06:02.556 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:02.557 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:06:03.623 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-04 Validate that all input fields reset when left blank&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](10)" classname="com.emi.runners.CucumberTestRunner" time="8.002">
+    <system-out><![CDATA[
+@loan @emi @field @positive @regression @tc_fl_05
+Scenario: TC-FL-05 Validate that decimal values are accepted in the Interest Rate field &amp#27;[90m# src/test/resources/features/emi_calculator.feature:60&amp#27;[0m
+10:06:03.639 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:06:04.431 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-04 Validate that all input fields reset when left blank [image/png 210418 bytes]
+
+10:06:06.421 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:06.421 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI leave all input fields empty in emi calculator&amp#27;[0m                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_leave_all_input_fields_empty()&amp#27;[0m
+10:06:08.475 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+
+    Embedding TC-FL-04 Validate that all input fields reset when left blank [image/png 140867 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall fields should reset to default values (zero or placeholders)&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.fields_should_reset_to_default_values()&amp#27;[0m
+
+    Embedding TC-FL-04 Validate that all input fields reset when left blank [image/png 140867 bytes]
+
+10:06:08.851 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-05 Validate that decimal values are accepted in the Interest Rate field [image/png 212716 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter interest rate value in emi calculator&amp#27;[0m                                    &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_decimal_in_interest_field()&amp#27;[0m
+
+    Embedding TC-FL-05 Validate that decimal values are accepted in the Interest Rate field [image/png 212926 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe Interest Rate field should accept and retain the decimal value&amp#27;[0m               &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.interest_rate_field_should_accept_decimal()&amp#27;[0m
+
+    Embedding TC-FL-05 Validate that decimal values are accepted in the Interest Rate field [image/png 212786 bytes]
+
+10:06:11.047 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:06:11.632 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-05 Validate that decimal values are accepted in the Interest Rate field&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](11)" classname="com.emi.runners.CucumberTestRunner" time="2.167">
+    <system-out><![CDATA[
+@loan @emi @field @positive @regression @tc_fl_05
+Scenario: TC-FL-05 Validate that decimal values are accepted in the Interest Rate field &amp#27;[90m# src/test/resources/features/emi_calculator.feature:60&amp#27;[0m
+10:06:11.650 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:06:13.805 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-05 Validate that decimal values are accepted in the Interest Rate field&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](11)" classname="com.emi.runners.CucumberTestRunner" time="9.061">
+    <system-out><![CDATA[
+@loan @emi @field @tenure @regression @tc_fl_06
+Scenario: TC-FL-06 Validate that Loan Tenure supports both year and month formats     &amp#27;[90m# src/test/resources/features/emi_calculator.feature:65&amp#27;[0m
+10:06:13.819 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:06:15.066 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:15.067 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:06:17.014 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:06:17.289 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:17.290 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                 &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-05 Validate that decimal values are accepted in the Interest Rate field [image/png 210418 bytes]
+
+10:06:19.344 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enter interest rate value in emi calculator&amp#27;[0m                                    &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_enter_decimal_in_interest_field()&amp#27;[0m
+
+    Embedding TC-FL-05 Validate that decimal values are accepted in the Interest Rate field [image/png 210591 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe Interest Rate field should accept and retain the decimal value&amp#27;[0m               &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.interest_rate_field_should_accept_decimal()&amp#27;[0m
+
+    Embedding TC-FL-05 Validate that decimal values are accepted in the Interest Rate field [image/png 210591 bytes]
+
+10:06:20.009 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                               &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-06 Validate that Loan Tenure supports both year and month formats [image/png 212716 bytes]
+
+10:06:22.311 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Tenure type validation passed. Year value: 5, Month value: 60
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI toggle the loan tenure type between years and months&amp#27;[0m                         &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_toggle_the_loan_tenure_type_between_years_and_months()&amp#27;[0m
+
+    Embedding TC-FL-06 Validate that Loan Tenure supports both year and month formats [image/png 132663 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe selected tenure type should update correctly with respect to year in month&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.selected_tenure_type_should_update_correctly()&amp#27;[0m
+
+    Embedding TC-FL-06 Validate that Loan Tenure supports both year and month formats [image/png 132479 bytes]
+
+10:06:22.681 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:06:22.868 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-06 Validate that Loan Tenure supports both year and month formats&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](12)" classname="com.emi.runners.CucumberTestRunner" time="2.844">
+    <system-out><![CDATA[
+@loan @emi @field @tenure @regression @tc_fl_06
+Scenario: TC-FL-06 Validate that Loan Tenure supports both year and month formats     &amp#27;[90m# src/test/resources/features/emi_calculator.feature:65&amp#27;[0m
+10:06:22.877 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:06:25.705 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:25.705 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:06:25.709 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-06 Validate that Loan Tenure supports both year and month formats&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](12)" classname="com.emi.runners.CucumberTestRunner" time="8.253">
+    <system-out><![CDATA[
+@loan @emi @field @dynamic @regression @tc_fl_07
+Scenario: TC-FL-07 Validate that EMI result updates dynamically on input change                                   &amp#27;[90m# src/test/resources/features/emi_calculator.feature:70&amp#27;[0m
+10:06:25.727 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:06:27.766 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:06:28.547 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:28.548 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                               &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-06 Validate that Loan Tenure supports both year and month formats [image/png 210418 bytes]
+
+10:06:30.470 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:06:30.861 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Tenure type validation passed. Year value: 5, Month value: 60
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI toggle the loan tenure type between years and months&amp#27;[0m                         &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_toggle_the_loan_tenure_type_between_years_and_months()&amp#27;[0m
+
+    Embedding TC-FL-06 Validate that Loan Tenure supports both year and month formats [image/png 138885 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe selected tenure type should update correctly with respect to year in month&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.selected_tenure_type_should_update_correctly()&amp#27;[0m
+
+    Embedding TC-FL-06 Validate that Loan Tenure supports both year and month formats [image/png 138725 bytes]
+
+10:06:31.232 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                                           &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-07 Validate that EMI result updates dynamically on input change [image/png 212716 bytes]
+
+1500000 9.5  8 11356
+10:06:33.784 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:06:33.962 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-07 Validate that EMI result updates dynamically on input change&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](13)" classname="com.emi.runners.CucumberTestRunner" time="7.47">
+    <system-out><![CDATA[
+@loan @emi @field @dynamic @regression @tc_fl_07
+Scenario: TC-FL-07 Validate that EMI result updates dynamically on input change                                   &amp#27;[90m# src/test/resources/features/emi_calculator.feature:70&amp#27;[0m
+10:06:33.978 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+10:06:35.290 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:06:36.947 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:06:37.051 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:37.051 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:06:38.480 [TestNG-tests-2] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI get the initial value of EMI result and i enter all values in emi calculator&amp#27;[0m                             &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_get_initial_emi_value_and_enter_loan_details()&amp#27;[0m
+
+    Embedding TC-FL-07 Validate that EMI result updates dynamically on input change [image/png 142038 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe EMI result should update dynamically as the input values change and differ from the previous EMI value&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.emi_result_should_update_on_input_change()&amp#27;[0m
+
+    Embedding TC-FL-07 Validate that EMI result updates dynamically on input change [image/png 142038 bytes]
+
+10:06:38.817 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:06:39.047 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the EMI Calculator page&amp#27;[0m                                                                           &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_am_on_the_emi_calculator_page()&amp#27;[0m
+
+    Embedding TC-FL-07 Validate that EMI result updates dynamically on input change [image/png 210418 bytes]
+
+1500000 9.5  8 11356
+10:06:41.437 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;TC-FL-07 Validate that EMI result updates dynamically on input change&quot;, &quot;EMI, Loan Amount, and Loan Tenure Calculator Validations&quot;](13)" classname="com.emi.runners.CucumberTestRunner" time="8.472">
+    <system-out><![CDATA[
+@tc_fn_02 @home @regression
+Scenario: Extract year-wise amortization data and export to Excel &amp#27;[90m# src/test/resources/features/home_loan.feature:7&amp#27;[0m
+10:06:41.448 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: chrome
+10:06:42.337 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Amount field set/read. Skipping equality validation due to dynamic behavior
+10:06:43.873 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Interest Rate field validation passed
+10:06:44.222 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:44.223 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:06:45.481 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Loan Term field validation passed
+10:06:46.186 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+10:06:46.981 [TestNG-tests-1] INFO  com.emi.pages.LoanCalculatorPage - Fees & Charge field validation passed
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI get the initial value of EMI result and i enter all values in emi calculator&amp#27;[0m                             &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.i_get_initial_emi_value_and_enter_loan_details()&amp#27;[0m
+
+    Embedding TC-FL-07 Validate that EMI result updates dynamically on input change [image/png 141853 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe EMI result should update dynamically as the input values change and differ from the previous EMI value&amp#27;[0m &amp#27;[90m# com.emi.stepdefinitions.LoanCalculatorSteps.emi_result_should_update_on_input_change()&amp#27;[0m
+
+    Embedding TC-FL-07 Validate that EMI result updates dynamically on input change [image/png 141853 bytes]
+
+10:06:47.374 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the Home Loan EMI Calculator page&amp#27;[0m                 &amp#27;[90m# com.emi.stepdefinitions.HomeLoanSteps.i_am_on_the_home_loan_emi_calculator_page()&amp#27;[0m
+
+    Embedding Extract year-wise amortization data and export to Excel [image/png 179046 bytes]
+
+10:06:49.907 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Extract year-wise amortization data and export to Excel&quot;, &quot;Home Loan EMI calculator&quot;](14)" classname="com.emi.runners.CucumberTestRunner" time="3.983">
+    <system-out><![CDATA[
+@tc_fn_02 @home @regression
+Scenario: Extract year-wise amortization data and export to Excel &amp#27;[90m# src/test/resources/features/home_loan.feature:7&amp#27;[0m
+10:06:49.925 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Initializing WebDriver for browser: edge
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI fill home loan values with by reading from file&amp#27;[0m          &amp#27;[90m# com.emi.stepdefinitions.HomeLoanSteps.i_fill_home_loan_values()&amp#27;[0m
+
+    Embedding Extract year-wise amortization data and export to Excel [image/png 180815 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI export the year-wise amortization to Excel&amp#27;[0m               &amp#27;[90m# com.emi.stepdefinitions.HomeLoanSteps.i_export_the_year_wise_amortization_to_excel()&amp#27;[0m
+
+    Embedding Extract year-wise amortization data and export to Excel [image/png 180309 bytes]
+
+10:06:50.988 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:06:52.697 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - WebDriver initialized successfully
+10:06:52.697 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Navigating to application URL: https://emicalculator.net/
+10:06:53.895 [TestNG-tests-2] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Extract year-wise amortization data and export to Excel&quot;, &quot;Home Loan EMI calculator&quot;](14)" classname="com.emi.runners.CucumberTestRunner" time="11.965">
+    <system-out><![CDATA[10:06:54.503 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Successfully navigated to application
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the Home Loan EMI Calculator page&amp#27;[0m                 &amp#27;[90m# com.emi.stepdefinitions.HomeLoanSteps.i_am_on_the_home_loan_emi_calculator_page()&amp#27;[0m
+
+    Embedding Extract year-wise amortization data and export to Excel [image/png 179257 bytes]
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI fill home loan values with by reading from file&amp#27;[0m          &amp#27;[90m# com.emi.stepdefinitions.HomeLoanSteps.i_fill_home_loan_values()&amp#27;[0m
+
+    Embedding Extract year-wise amortization data and export to Excel [image/png 181064 bytes]
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI export the year-wise amortization to Excel&amp#27;[0m               &amp#27;[90m# com.emi.stepdefinitions.HomeLoanSteps.i_export_the_year_wise_amortization_to_excel()&amp#27;[0m
+
+    Embedding Extract year-wise amortization data and export to Excel [image/png 180651 bytes]
+
+10:06:58.932 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Closing browser and cleaning up resources
+10:07:01.864 [TestNG-tests-1] INFO  com.emi.base.DriverSetup - Browser closed successfully
+]]></system-out>
+  </testcase>
+</testsuite>

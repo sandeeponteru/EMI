@@ -1,0 +1,1 @@
+{"uuid":"70a92fb0-4911-401b-a424-d195d6d50703","name":"Cucumber Parallel Browser Suite","children":["9cf93c81-acda-4c70-b107-ab8e1e4d9b10"],"befores":[{"name":"beforeSuite","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1756961736583,"stop":1756961736596}],"afters":[],"start":1756961736533,"stop":1756962082723}

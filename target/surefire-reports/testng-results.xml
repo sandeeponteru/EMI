@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="28" passed="28" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T10:03:41 IST" name="Cucumber Parallel Browser Suite" finished-at="2025-09-04T10:07:01 IST" duration-ms="200245">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-09-04T10:03:41 IST" name="Run Cucumber - Chrome" finished-at="2025-09-04T10:06:53 IST" duration-ms="192268">
+      <class name="com.emi.runners.CucumberTestRunner">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:03:41 IST" name="beforeSuite" finished-at="2025-09-04T10:03:41 IST" duration-ms="63" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:03:41 IST" name="setUpClass" finished-at="2025-09-04T10:03:42 IST" duration-ms="594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@676f0a60]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:03:42 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:03:56 IST" duration-ms="13945" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Calculate Car EMI for 1 year loan and verify first month breakdown"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Car EMI calculation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:03:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:14 IST" duration-ms="18139" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-03 Navigate to EMI Calculator tab and verify UI elements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:04:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:25 IST" duration-ms="11386" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:04:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:41 IST" duration-ms="16238" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:04:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:53 IST" duration-ms="11805" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:04:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:10 IST" duration-ms="17130" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:05:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:26 IST" duration-ms="15872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-01 Validate EMI text boxes with valid inputs"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:05:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:38 IST" duration-ms="11993" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-02 Validate that all input fields reset on non-numeric input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:05:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:51 IST" duration-ms="12385" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-03 Validate that all input fields reset on negative input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:05:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:03 IST" duration-ms="12447" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-04 Validate that all input fields reset when left blank"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:06:03 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:13 IST" duration-ms="10177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-05 Validate that decimal values are accepted in the Interest Rate field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:06:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:25 IST" duration-ms="11905" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-06 Validate that Loan Tenure supports both year and month formats"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:06:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:41 IST" duration-ms="15726" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-07 Validate that EMI result updates dynamically on input change"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:06:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:53 IST" duration-ms="12456" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Extract year-wise amortization data and export to Excel"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Loan EMI calculator"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.emi.runners.CucumberTestRunner@4201a617]" started-at="2025-09-04T10:06:53 IST" name="tearDownClass" finished-at="2025-09-04T10:06:53 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.emi.runners.CucumberTestRunner -->
+    </test> <!-- Run Cucumber - Chrome -->
+    <test started-at="2025-09-04T10:03:41 IST" name="Run Cucumber - Edge" finished-at="2025-09-04T10:07:01 IST" duration-ms="200245">
+      <class name="com.emi.runners.CucumberTestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:03:41 IST" name="setUpClass" finished-at="2025-09-04T10:03:42 IST" duration-ms="591" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2617f816]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:03:42 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:03:57 IST" duration-ms="15652" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Calculate Car EMI for 1 year loan and verify first month breakdown"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Car EMI calculation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:03:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:18 IST" duration-ms="20327" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-03 Navigate to EMI Calculator tab and verify UI elements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:04:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:31 IST" duration-ms="13582" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-04 Change Loan Tenure from years to months and verify scale adjustment"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:04:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:04:49 IST" duration-ms="17540" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-05 Navigate to Loan Amount Calculator tab and verify UI elements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:04:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:01 IST" duration-ms="12160" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-06 Change Loan Tenure from years to months and verify scale adjustment"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:05:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:18 IST" duration-ms="16947" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FN-07 Navigate to Loan Tenure Calculator tab and verify UI elements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:05:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:34 IST" duration-ms="16183" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-01 Validate EMI text boxes with valid inputs"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:05:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:47 IST" duration-ms="12875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-02 Validate that all input fields reset on non-numeric input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:05:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:05:59 IST" duration-ms="12156" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-03 Validate that all input fields reset on negative input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:05:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:11 IST" duration-ms="11928" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-04 Validate that all input fields reset when left blank"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:06:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:22 IST" duration-ms="11236" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-05 Validate that decimal values are accepted in the Interest Rate field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:06:22 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:33 IST" duration-ms="11097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-06 Validate that Loan Tenure supports both year and month formats"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:06:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:06:49 IST" duration-ms="15944" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["TC-FL-07 Validate that EMI result updates dynamically on input change"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["EMI, Loan Amount, and Loan Tenure Calculator Validations"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:06:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-04T10:07:01 IST" duration-ms="11967" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Extract year-wise amortization data and export to Excel"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Loan EMI calculator"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.emi.runners.CucumberTestRunner@27a0a5a2]" started-at="2025-09-04T10:07:01 IST" name="tearDownClass" finished-at="2025-09-04T10:07:01 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.emi.runners.CucumberTestRunner -->
+    </test> <!-- Run Cucumber - Edge -->
+  </suite> <!-- Cucumber Parallel Browser Suite -->
+</testng-results>
